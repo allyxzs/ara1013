@@ -1,0 +1,17 @@
+[package]
+name="ara1013"
+version="1.0.0"
+edition="2021"
+description="ARA 1013 Ocean Guardian — local ocean risk matrix, no external crates"
+license="MIT"
+
+[lib]
+name="ara1013"
+path="src/lib.rs"
+
+[[bin]]
+name="ara1013"
+path="src/main.rs"
+
+[profile.release]
+opt-level=3
